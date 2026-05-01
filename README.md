@@ -1,4 +1,4 @@
-# ARIADNE
+# Medical Image Analysis Repository
 
 Medical image analysis using reinforcement learning.
 
@@ -45,10 +45,6 @@ pip install -r requirements.txt
 # Training
 python train/train_rl_agent.py --dataset_path /path/to/data --total_timesteps 100000
 ```
-
-## Documentation
-
-See [CLAUDE.md](./CLAUDE.md) for detailed development guidance.
 
 ## License
 
